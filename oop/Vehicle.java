@@ -2,10 +2,13 @@ package collections.oop;
 
 public class Vehicle {
 
-    protected String brand = "Mercedes";
+    protected static String brand = "Mercedes";
 
     protected String color = "Red";
 
+    public Vehicle(String brand) {
+        this.brand = brand;
+    }
     public void honk() {
         System.out.println("Tuut, tuut!");
     }

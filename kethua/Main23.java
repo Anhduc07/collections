@@ -6,5 +6,9 @@ public class Main23 {
         User user = new User("ANDHJF", "NAHFNKSF");
 
         System.out.println("EMAIL"+user.getEmail());
+
+
     }
+
+
 }
